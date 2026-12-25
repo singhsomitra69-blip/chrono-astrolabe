@@ -1,0 +1,6 @@
+{
+  "appId": "com.astrolabe.spacetime",
+  "appName": "Chrono Astrolabe",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
