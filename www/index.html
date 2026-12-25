@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Chrono-Astrolabe // Stellar Interactions</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="crt-overlay"></div>
+
+  <aside id="ui-panel">
+    <div class="hud-corner top-left"></div>
+    <div class="hud-corner bottom-right"></div>
+
+    <header class="panel-header">
+      <span class="folio-tag">FOLIO V // N-BODY ASTROLABE</span>
+      <h2>CHRONO-ASTROLABE</h2>
+      <p class="epigraph" id="mode-desc">“Two stellar wells locked in mutual orbit, radiating ripples across spacetime.”</p>
+    </header>
+
+    <div class="divider"></div>
+
+    <div class="control-group">
+      <label for="mode-select">
+        <span>STELLAR INTERACTION</span>
+      </label>
+      <select id="mode-select">
+        <option value="binary">I. BINARY ORBIT &amp; WAVES</option>
+        <option value="accretion">II. ROCHE MASS TRANSFER</option>
+        <option value="slingshot">III. HYPERBOLIC FLYBY</option>
+        <option value="threebody">IV. THREE-BODY CHAOS</option>
+      </select>
+    </div>
+
+    <div class="control-group">
+      <label for="mass-slider">
+        <span>STELLAR MASS SCALE [M☉]</span>
+        <span class="readout" id="mass-val">150</span>
+      </label>
+      <input type="range" id="mass-slider" min="60" max="320" value="150" />
+    </div>
+
+    <div class="control-group">
+      <label for="speed-slider">
+        <span>PROBE VELOCITY [v/c]</span>
+        <span class="readout" id="speed-val">1.0</span>
+      </label>
+      <input type="range" id="speed-slider" min="0.4" max="1.6" step="0.1" value="1.0" />
+    </div>
+
+    <div class="button-row">
+      <button id="launch-btn" class="btn-primary">+ INJECT PROBE</button>
+      <button id="reset-btn" class="btn-secondary">RESET STARS</button>
+    </div>
+
+    <footer class="panel-footer">
+      <span>[DRAG] ORBIT VIEW</span>
+      <span>[PINCH/WHEEL] ZOOM</span>
+    </footer>
+  </aside>
+
+  <canvas id="sim-canvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
